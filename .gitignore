@@ -1,0 +1,10 @@
+# Temp extraction folders
+_tmp_*/
+
+# Packaged skill build artifacts — we version the source, not the zip
+*.skill
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
